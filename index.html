@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>📧 Spam Detector Pro</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+  <div class="top-bar">
+    <h2>📧 Spam Detector</h2>
+    <button id="toggleMode">🌙</button>
+  </div>
+
+  <textarea id="text" placeholder="Paste email content..."></textarea>
+
+  <input type="file" id="fileInput" accept=".txt">
+
+  <button onclick="detectSpam()">Check Email</button>
+
+  <div id="resultBox"></div>
+
+  <div class="progress">
+    <div class="bar" id="bar"></div>
+  </div>
+
+  <div id="percent"></div>
+
+  <div class="highlight" id="highlight"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
